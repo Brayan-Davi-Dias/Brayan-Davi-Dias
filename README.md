@@ -1,0 +1,61 @@
+<div align="center">
+
+# Olá, eu sou o Brayan Davi 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Desenvolvedor+em+forma%C3%A7%C3%A3o;Python+%7C+Flask+%7C+JavaScript;An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Freelancer+%7C+Pulse+Fusion)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+## 👨‍💻 Sobre mim
+
+- 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na Anhanguera — 4º semestre, formando em junho de 2027
+- 🚀 **Full Stack com IA — 580h** na Infinity School (Python, HTML, CSS, JavaScript)
+- 💼 Desenvolvedor web freelancer — **Pulse Fusion**
+- 📍 Osasco/SP, Brasil
+- 🎯 Foco atual: entrar na área de tecnologia — suporte, desenvolvimento e dados
+
+---
+
+## 🛠️ Tecnologias
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 🚀 Projetos em destaque
+
+| Projeto | O que é | Links |
+|---|---|---|
+| **Wayne** | Sistema de gestão (TCC) | [Demo](https://brayan-davi-dias.github.io/projeto-wayne/) · [App](https://projeto-wayne-teste.onrender.com) · [Repo](https://github.com/Brayan-Davi-Dias/projeto-wayne) |
+| **Clínica Vida+** | Sistema para clínica | [Demo](https://brayan-davi-dias.github.io/clinica-vida-mais/) · [App](https://clinica-vida-mais-28l6.onrender.com) · [Repo](https://github.com/Brayan-Davi-Dias/clinica-vida-mais) |
+| **RH Vision** | Sistema de RH | [Demo](https://brayan-davi-dias.github.io/rh-vision/) · [App](https://rh-vision.onrender.com) · [Repo](https://github.com/Brayan-Davi-Dias/rh-vision) |
+| **Agendamento WhatsApp** | Bot de agendamento para psicóloga | [Repo](https://github.com/Brayan-Davi-Dias/prototipo-agendamento-whatsapp-psicologa) |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Brayan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Brayan-Davi-Dias&show_icons=true&theme=dark&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF&bg_color=0D1117&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Brayan-Davi-Dias&layout=compact&theme=dark&title_color=00BFFF&text_color=FFFFFF&bg_color=0D1117&hide_border=true)
+
+</div>
+
+---
+
+## 📫 Onde me encontrar
+
+[![Portfólio](https://img.shields.io/badge/Portfólio-00BFFF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portifoliobrayan.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brayan-davi)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brayan.davi2019@gmail.com)
