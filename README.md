@@ -73,6 +73,7 @@
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-00BFFF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portifoliobrayan.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brayan-davi)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511983121427)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brayan.davi2019@gmail.com)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FF2D78,6A5ACD,00BFFF&height=120&section=footer)
